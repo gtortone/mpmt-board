@@ -71,4 +71,5 @@ actions:
       - libboost-serialization-dev
       - libzmq3-dev
       - cppzmq-dev
+      - polkitd
 

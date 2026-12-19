@@ -26,10 +26,6 @@ actions:
 
   - action: run
     chroot: true
-    command: echo zynq > /etc/hostname
-
-  - action: run
-    chroot: true
     command: pip3 install minimalmodbus cmd2==2.7.0 colorama smbus2 pymodbus==3.9.2 psutil uv --break-system-packages
 
   - action: overlay
@@ -175,6 +171,10 @@ actions:
   - action: run
     chroot: true
     command: echo 'root:$1$TzpfaNEc$tjqCamkIJFUytJokydS8w.' | /usr/sbin/chpasswd -e
+
+  - action: run
+    chroot: true
+    command: rm /etc/hostname
 
   - action: run
     chroot: false
